@@ -1,5 +1,5 @@
 import git as GitPython
-
+ 
 class Git:
     def __init__(self, path):
         self.repo = GitPython.Repo(path)
